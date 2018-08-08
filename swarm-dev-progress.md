@@ -1,0 +1,1 @@
+moved to https://github.com/ethersphere/swarm/wiki/swarm-dev-progress
