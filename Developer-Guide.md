@@ -1,21 +1,21 @@
 ### Native DApps
 
-[Introduction and packages](https://github.com/ethereum/go-ethereum/wiki/Native:-Introduction)
+[Introduction and packages](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Native:-Introduction)
 
-[Account management](https://github.com/ethereum/go-ethereum/wiki/Native:-Account-management)
+[Account management](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Native:-Account-management)
 
 ### Mobile platforms  
 
-[Introduction and packages](https://github.com/ethereum/go-ethereum/wiki/Mobile:-Introduction)
+[Introduction and packages](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Mobile:-Introduction)
 
-[Account management](https://github.com/ethereum/go-ethereum/wiki/Mobile:-Account-management)
+[Account management](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Mobile:-Account-management)
 
 ### Transaction tracing
 
-[Introduction and basics](https://github.com/ethereum/go-ethereum/wiki/Tracing:-Introduction)
+[Introduction and basics](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Tracing:-Introduction)
 
-[Custom in-node tracers](https://github.com/ethereum/go-ethereum/wiki/Tracing:-Custom-tracers)
+[Custom in-node tracers](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Tracing:-Custom-tracers)
 
-[Full blockchain tracing](https://github.com/ethereum/go-ethereum/wiki/Tracing:-Blockchain-tracing)
+[Full blockchain tracing](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Tracing:-Blockchain-tracing)
 
-[Dependency exfiltration](https://github.com/ethereum/go-ethereum/wiki/Tracing:-Exfiltration)
+[Dependency exfiltration](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Tracing:-Exfiltration)

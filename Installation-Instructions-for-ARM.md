@@ -1,6 +1,6 @@
 # Installation Instructions for ARM
 
-Geth is built for ARM using cross-compilation. See [Cross compiling Ethereum](https://github.com/ethereum/go-ethereum/wiki/Cross-compiling-Ethereum) for more details.
+Geth is built for ARM using cross-compilation. See [Cross compiling PFC](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Cross-compiling-PFC) for more details.
 
 ## RasPi 2
 

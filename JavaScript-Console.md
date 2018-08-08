@@ -1,6 +1,6 @@
-Ethereum implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
+PFC implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
  
-Ethereum's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/ethereum/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console#javascript-console-api).
+PFC's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/ethereum/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/PFC-PeafowlChain/PFCoin/wiki/JavaScript-Console#javascript-console-api).
 
 ## Interactive use: the JSRE REPL  Console
 
@@ -59,7 +59,7 @@ The go-ethereum JSRE uses the [Otto JS VM](https://github.com/robertkrimen/otto)
 * "use strict" will parse, but does nothing.
 * The regular expression engine (re2/regexp) is not fully compatible with the ECMA5 specification.
 
-Note that the other known limitation of Otto (namely the lack of timers) is taken care of. Ethereum JSRE implements both `setTimeout` and `setInterval`. In addition to this, the console provides `admin.sleep(seconds)` as well as a "blocktime sleep" method `admin.sleepBlocks(number)`. 
+Note that the other known limitation of Otto (namely the lack of timers) is taken care of. PFC JSRE implements both `setTimeout` and `setInterval`. In addition to this, the console provides `admin.sleep(seconds)` as well as a "blocktime sleep" method `admin.sleepBlocks(number)`. 
 
 Since `web3.js` uses the [`bignumber.js`](https://github.com/MikeMcl/bignumber.js) library (MIT Expat Licence), it is also autoloded.
 
@@ -71,4 +71,4 @@ In addition to the full functionality of JS (as per ECMA5), the ethereum JSRE is
 
 Beside the official [DApp API](https://github.com/ethereum/wiki/wiki/JSON-RPC) interface the go ethereum node has support for additional management API's. These API's are offered using [JSON-RPC](http://www.jsonrpc.org/specification) and follow the same conventions as used in the DApp API. The go ethereum package comes with a console client which has support for all additional API's.
 
-[The management API has its own wiki page](https://github.com/ethereum/go-ethereum/wiki/Management-APIs).
+[The management API has its own wiki page](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Management-APIs).

@@ -55,7 +55,7 @@ These additional APIs follow the same conventions as the official DApp APIs. Web
 [extended](https://github.com/ethereum/web3.js/pull/229) and used to consume these additional APIs. 
 
 The different functions are split into multiple smaller logically grouped APIs. Examples are given
-for the [JavaScript console](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console) but
+for the [JavaScript console](https://github.com/PFC-PeafowlChain/PFCoin/wiki/JavaScript-Console) but
 can easily be converted to an RPC request.
 
 **2 examples:**
@@ -941,7 +941,7 @@ Returns the address of the new account.
 
 ### personal_listAccounts
 
-Returns all the Ethereum account addresses of all keys
+Returns all the PFC account addresses of all keys
 in the key store.
 
 | Client    | Method invocation                                   |
@@ -1065,10 +1065,10 @@ undefined
 
 ### personal_sign
 
-The sign method calculates an Ethereum specific signature with:
-`sign(keccack256("\x19Ethereum Signed Message:\n" + len(message) + message)))`.
+The sign method calculates an PFC specific signature with:
+`sign(keccack256("\x19PFC Signed Message:\n" + len(message) + message)))`.
 
-By adding a prefix to the message makes the calculated signature recognisable as an Ethereum specific signature. This prevents misuse where a malicious DApp can sign arbitrary data (e.g. transaction) and use the signature to impersonate the victim.
+By adding a prefix to the message makes the calculated signature recognisable as an PFC specific signature. This prevents misuse where a malicious DApp can sign arbitrary data (e.g. transaction) and use the signature to impersonate the victim.
 
 See ecRecover to verify the signature.
 

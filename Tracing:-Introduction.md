@@ -1,14 +1,14 @@
-There are two different types of transactions in Ethereum: plain value transfers and contract executions. A plain value transfer just moves Ether from one account to another and as such is uninteresting from this guide's perspective. If however the recipient of a transaction is a contract account with associated EVM (Ethereum Virtual Machine) bytecode – beside transferring any Ether – the code will also be executed as part of the transaction.
+There are two different types of transactions in PFC: plain value transfers and contract executions. A plain value transfer just moves Ether from one account to another and as such is uninteresting from this guide's perspective. If however the recipient of a transaction is a contract account with associated EVM (PFC Virtual Machine) bytecode – beside transferring any Ether – the code will also be executed as part of the transaction.
 
-Having code associated with Ethereum accounts permits transactions to do arbitrarilly complex data storage and enables them to act on the previously stored data by further transacting internally with outside accounts and contracts. This creates an intertwined ecosystem of contracts, where a single transaction can interact with tens or hunderds of accounts.
+Having code associated with PFC accounts permits transactions to do arbitrarilly complex data storage and enables them to act on the previously stored data by further transacting internally with outside accounts and contracts. This creates an intertwined ecosystem of contracts, where a single transaction can interact with tens or hunderds of accounts.
 
 The downside of contract execution is that it is very hard to say what a transaction actually did. A transaction receipt does contain a status code to check whether execution succeeded or not, but there's no way to see what data was modified, nor what external contracts where invoked. In order to introspect a transaction, we need to trace its execution.
 
 ## Tracing prerequisites
 
-In its simplest form, tracing a transaction entails requesting the Ethereum node to reexecute the desired transaction with varying degrees of data collection and have it return the aggregated summary for post processing. Reexecuting a transaction however has a few prerequisites to be met.
+In its simplest form, tracing a transaction entails requesting the PFC node to reexecute the desired transaction with varying degrees of data collection and have it return the aggregated summary for post processing. Reexecuting a transaction however has a few prerequisites to be met.
 
-In order for an Ethereum node to reexecute a transaction, it needs to have available all historical state accessed by the transaction:
+In order for an PFC node to reexecute a transaction, it needs to have available all historical state accessed by the transaction:
 
  * Balance, nonce, bytecode and storage of both the recipient as well as all internally invoked contracts.
  * Block metadata referenced during execution of both the outer as well as all internally created transactions.
@@ -65,7 +65,7 @@ The entire output of an raw EVM opcode trace is a JSON object having a few metad
 
 ### Generating basic traces
 
-To generate a raw EVM opcode trace, `go-ethereum` provides a few [RPC API endpoints](https://github.com/ethereum/go-ethereum/wiki/Management-APIs), out of which the most commonly used is [`debug_traceTransaction`](https://github.com/ethereum/go-ethereum/wiki/Management-APIs#debug_tracetransaction). 
+To generate a raw EVM opcode trace, `go-ethereum` provides a few [RPC API endpoints](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Management-APIs), out of which the most commonly used is [`debug_traceTransaction`](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Management-APIs#debug_tracetransaction). 
 
 In its simplest form, `traceTransaction` accepts a transaction hash as its sole argument, traces the transaction, aggregates all the generated data and returns it as a **large** JSON object. A sample invocation from the Geth console would be:
 
@@ -111,7 +111,7 @@ Running the above operation on the Rinkeby network will result in this significa
 
 Although the raw opcode traces we've generated above have their use, this basic way of tracing is problematic in the real world. Having an individual log entry for every single opcode is too low level for most use cases, and will require developers to create additional tools to post-process the traces. Additionally, a full opcode trace can easily go into the hundreds of megabytes, making them very resource intensive to get out of the node and process externally.
 
-To avoid all of the previously mentioned issues, `go-ethereum` supports running custom JavaScript tracers *within* the Ethereum node, which have full access to the EVM stack, memory and contract storage. This permits developers to only gather the data they need, and do any processing **at** the data. Please see the next section for our *custom in-node tracers*.
+To avoid all of the previously mentioned issues, `go-ethereum` supports running custom JavaScript tracers *within* the PFC node, which have full access to the EVM stack, memory and contract storage. This permits developers to only gather the data they need, and do any processing **at** the data. Please see the next section for our *custom in-node tracers*.
 
 ### Pruning
 

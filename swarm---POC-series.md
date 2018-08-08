@@ -12,7 +12,7 @@ https://github.com/ethereum/go-ethereum/projects/6
 * [x] rebase on geth 1.5 edge
 * [x] small toynet deployed, see [network monitor](http://146.185.130.117/)
 * [x] support for separate url schemes for dns enabled, immutable and raw manifest - feature [#2279](https://github.com/ethereum/go-ethereum/issues/2279)
-* [x] Ethereum name service integration
+* [x] PFC name service integration
 * [x] scripted network tests, cluster control framework
 * [x] algorithmic improvements on chunker split/join
 * [x] algorithmic improvements on upload/download
