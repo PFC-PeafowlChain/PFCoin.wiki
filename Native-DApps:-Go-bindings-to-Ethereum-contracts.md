@@ -46,7 +46,7 @@ you have a valid Go development environment set up, `godep` installed and the go
 repository checked out correctly, you can build the generator with:
 
 ```
-$ cd $GOPATH/src/github.com/ethereum/go-ethereum
+$ cd $GOPATH/src/github.com/PFC-PeafowlChain/PFCoin
 $ godep go install ./cmd/abigen
 ```
 
@@ -95,8 +95,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/ethclient"
+	"github.com/PFC-PeafowlChain/PFCoin/common"
+	"github.com/PFC-PeafowlChain/PFCoin/ethclient"
 )
 
 func main() {
@@ -157,9 +157,9 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/accounts/abi/bind"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/ethclient"
+	"github.com/PFC-PeafowlChain/PFCoin/accounts/abi/bind"
+	"github.com/PFC-PeafowlChain/PFCoin/common"
+	"github.com/PFC-PeafowlChain/PFCoin/ethclient"
 )
 
 const key = `paste the contents of your *testnet* key json here`
@@ -279,8 +279,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ethereum/go-ethereum/accounts/abi/bind"
-	"github.com/ethereum/go-ethereum/ethclient"
+	"github.com/PFC-PeafowlChain/PFCoin/accounts/abi/bind"
+	"github.com/PFC-PeafowlChain/PFCoin/ethclient"
 )
 
 const key = `paste the contents of your *testnet* key json here`
@@ -388,10 +388,10 @@ import (
 	"log"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/accounts/abi/bind"
-	"github.com/ethereum/go-ethereum/accounts/abi/bind/backends"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/crypto"
+	"github.com/PFC-PeafowlChain/PFCoin/accounts/abi/bind"
+	"github.com/PFC-PeafowlChain/PFCoin/accounts/abi/bind/backends"
+	"github.com/PFC-PeafowlChain/PFCoin/core"
+	"github.com/PFC-PeafowlChain/PFCoin/crypto"
 )
 
 func main() {

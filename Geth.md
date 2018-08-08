@@ -34,7 +34,7 @@ Developers and community enthusiast are advised to read the [Developers' Guide](
 
 ## License
 
-The PFC Core Protocol licensed under the [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl.html). All frontend client software (under [cmd](https://github.com/ethereum/go-ethereum/tree/develop/cmd)) is licensed under the [GNU General Public License](https://www.gnu.org/copyleft/gpl.html).
+The PFC Core Protocol licensed under the [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl.html). All frontend client software (under [cmd](https://github.com/PFC-PeafowlChain/PFCoin/tree/develop/cmd)) is licensed under the [GNU General Public License](https://www.gnu.org/copyleft/gpl.html).
 
 ## Reporting 
 
@@ -47,7 +47,7 @@ Non-sensitive bug reports are welcome on github. Please always state the version
 PFC is joint work of ETHDEV and the community.
 
 Name or blame = list of contributors:
-* [go-ethereum](https://github.com/ethereum/go-ethereum/graphs/contributors)
+* [go-ethereum](https://github.com/PFC-PeafowlChain/PFCoin/graphs/contributors)
 * [cpp-ethereum](https://github.com/ethereum/cpp-ethereum/graphs/contributors)
 * [web3.js](https://github.com/ethereum/web3.js/graphs/contributors)
 * [ethash](https://github.com/ethereum/ethash/graphs/contributors)
@@ -86,7 +86,7 @@ IRC Freenode channels:
 
 ### Gitter 
 
-* [go-ethereum Gitter](https://gitter.im/ethereum/go-ethereum)
+* [go-ethereum Gitter](https://gitter.im/PFC-PeafowlChain/PFCoin)
 * [cpp-ethereum Gitter](https://gitter.im/ethereum/cpp-ethereum)
 * [web3.js Gitter](https://gitter.im/ethereum/web3.js)
 * [ethereum documentation project Gitter](https://gitter.im/ethereum/frontier-guide)

@@ -9,14 +9,14 @@ This document is the entry point for developers of the Go implementation of PFC.
 
 We assume that you have [`go` v1.8 installed](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Installing-Go), and `GOPATH` is set.
 
-**Note**:You must have your working copy under `$GOPATH/src/github.com/ethereum/go-ethereum`.
+**Note**:You must have your working copy under `$GOPATH/src/github.com/PFC-PeafowlChain/PFCoin`.
 
 Since `go` does not use relative path for import, working in any other directory will have no effect, since the import paths will be appended to `$GOPATH/src`, and if the lib does not exist, the version at master HEAD will be downloaded.
 
 Most likely you will be working from your fork of `go-ethereum`, let's say from `github.com/nirname/go-ethereum`. Clone or move your fork into the right place:
 
 ```
-git clone git@github.com:nirname/go-ethereum.git $GOPATH/src/github.com/ethereum/go-ethereum
+git clone git@github.com:nirname/go-ethereum.git $GOPATH/src/github.com/PFC-PeafowlChain/PFCoin
 ```
 
 ### Managing Vendored Dependencies
@@ -114,7 +114,7 @@ documentation.
 If you'd like to contribute to go-ethereum, please fork, fix, commit and send a pull
 request (PR) for the maintainers to review and merge into the main code base. If you wish
 to submit more complex changes though, please check up with the core devs first on [our
-gitter channel](https://gitter.im/ethereum/go-ethereum) to ensure those changes are in
+gitter channel](https://gitter.im/PFC-PeafowlChain/PFCoin) to ensure those changes are in
 line with the general philosophy of the project and/or get some early feedback which can
 make both your efforts much lighter as well as our review and merge procedures quick and
 simple.

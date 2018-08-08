@@ -45,12 +45,12 @@
 - https://forum.ethereum.org/discussion/comment/7593/#Comment_7593
 
 ## Code 
-- bzz PR: https://github.com/ethereum/go-ethereum/pull/255, 
+- bzz PR: https://github.com/PFC-PeafowlChain/PFCoin/pull/255, 
 - repo https://github.com/ethersphere/go-ethereum/tree/bzz/
-- ethereum p2p: https://github.com/ethereum/go-ethereum/p2p
-- peer selection, peer pool: https://github.com/ethereum/go-ethereum/pull/253 
+- ethereum p2p: https://github.com/PFC-PeafowlChain/PFCoin/p2p
+- peer selection, peer pool: https://github.com/PFC-PeafowlChain/PFCoin/pull/253 
 - p2p cademlia branch (discontinued): https://github.com/ethersphere/go-ethereum/tree/kademlia
-- Felix's node discovery code: https://github.com/ethereum/go-ethereum/tree/develop/p2p/discover
+- Felix's node discovery code: https://github.com/PFC-PeafowlChain/PFCoin/tree/develop/p2p/discover
 
 # Alternatives
 

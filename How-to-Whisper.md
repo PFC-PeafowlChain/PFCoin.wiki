@@ -71,8 +71,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/whisper"
+	"github.com/PFC-PeafowlChain/PFCoin/p2p"
+	"github.com/PFC-PeafowlChain/PFCoin/whisper"
 	"github.com/obscuren/secp256k1-go"
 )
 

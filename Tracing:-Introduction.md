@@ -126,7 +126,7 @@ Say you want to do a trace on block `B`. Now there are a couple of cases:
 
 Here's what happens in each respective case:
 
-1. Geth will regenerate the desired state by replaying blocks from the closest point in time before `B` where it has full state. This defaults to [`128`](https://github.com/ethereum/go-ethereum/blob/master/eth/api_tracer.go#L52) blocks max, but you can specify more in the actual call `... "reexec":1000 .. }` to the tracer. 
+1. Geth will regenerate the desired state by replaying blocks from the closest point in time before `B` where it has full state. This defaults to [`128`](https://github.com/PFC-PeafowlChain/PFCoin/blob/master/eth/api_tracer.go#L52) blocks max, but you can specify more in the actual call `... "reexec":1000 .. }` to the tracer. 
 2. Sorry, can't be done without replaying from genesis.   
 3. Same as 1)
 4. Does not need to replay anything, can immediately load up the state and serve the request. 

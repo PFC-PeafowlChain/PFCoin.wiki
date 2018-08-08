@@ -16,7 +16,7 @@ pacman -S git go gcc
 
 Download and build geth
 ```shell
-git clone https://github.com/ethereum/go-ethereum
+git clone https://github.com/PFC-PeafowlChain/PFCoin
 cd go-ethereum
 make geth
 ```

@@ -24,7 +24,7 @@ You can alternatively install only the `geth` CLI with `apt-get install geth` if
 Clone the repository to a directory of your choosing:
 
 ```shell
-git clone https://github.com/ethereum/go-ethereum
+git clone https://github.com/PFC-PeafowlChain/PFCoin
 ```
 Install latest distribution of Go (v1.7) if you don't have it already:
 

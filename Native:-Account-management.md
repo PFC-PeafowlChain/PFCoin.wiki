@@ -17,14 +17,14 @@ The important thing to know when using the encrypted keystore is that the crypto
 
 As such, *standard* is more suitable for native applications, but you should be aware of the trade-offs nonetheless in case you you're targeting more resource constrained environments.
 
-*For those interested in the cryptographic and/or implementation details, the key-store uses the `secp256k1` elliptic curve as defined in the [Standards for Efficient Cryptography](http://www.secg.org/sec2-v2.pdf), implemented by the [`libsecp256k`](https://github.com/bitcoin-core/secp256k1) library and wrapped by [`github.com/ethereum/go-ethereum/accounts`](https://godoc.org/github.com/ethereum/go-ethereum/accounts). Accounts are stored on disk in the [Web3 Secret Storage](https://github.com/ethereum/wiki/wiki/Web3-Secret-Storage-Definition) format.*
+*For those interested in the cryptographic and/or implementation details, the key-store uses the `secp256k1` elliptic curve as defined in the [Standards for Efficient Cryptography](http://www.secg.org/sec2-v2.pdf), implemented by the [`libsecp256k`](https://github.com/bitcoin-core/secp256k1) library and wrapped by [`github.com/PFC-PeafowlChain/PFCoin/accounts`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts). Accounts are stored on disk in the [Web3 Secret Storage](https://github.com/ethereum/wiki/wiki/Web3-Secret-Storage-Definition) format.*
 
 ### Keystores from Go
 
-The encrypted keystore is implemented by the [`accounts.Manager`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager) struct from the [`github.com/ethereum/go-ethereum/accounts`](https://godoc.org/github.com/ethereum/go-ethereum/accounts) package, which also contains the configuration constants for the *standard* or *light* security modes described above. Hence to do client side account management from Go, you'll need to import only the `accounts` package into your code:
+The encrypted keystore is implemented by the [`accounts.Manager`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager) struct from the [`github.com/PFC-PeafowlChain/PFCoin/accounts`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts) package, which also contains the configuration constants for the *standard* or *light* security modes described above. Hence to do client side account management from Go, you'll need to import only the `accounts` package into your code:
 
 ```go
-import "github.com/ethereum/go-ethereum/accounts"
+import "github.com/PFC-PeafowlChain/PFCoin/accounts"
 ```
 
 Afterwards you can create a new encrypted account manager via:
@@ -35,7 +35,7 @@ am := accounts.NewManager("/path/to/keystore", accounts.StandardScryptN, account
 
 The path to the keystore folder needs to be a location that is writable by the local user but non-readable for other system users (for security reasons obviously), so we'd recommend placing it either inside your user's home directory or even more locked down for backend applications.
 
-The last two arguments of [`accounts.NewManager`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#NewManager) are the crypto parameters defining how resource-intensive the keystore encryption should be. You can choose between [`accounts.StandardScryptN, accounts.StandardScryptP`, `accounts.LightScryptN, accounts.LightScryptP`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#pkg-constants) or specify your own numbers (please make sure you understand the underlying cryptography for this). We recommend using the *standard* version. 
+The last two arguments of [`accounts.NewManager`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#NewManager) are the crypto parameters defining how resource-intensive the keystore encryption should be. You can choose between [`accounts.StandardScryptN, accounts.StandardScryptP`, `accounts.LightScryptN, accounts.LightScryptP`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#pkg-constants) or specify your own numbers (please make sure you understand the underlying cryptography for this). We recommend using the *standard* version. 
 
 ## Account lifecycle
 
@@ -55,7 +55,7 @@ This individuality however means that any operation requiring access to an accou
 
 ### Accounts from Go
 
-An PFC account is implemented by the [`accounts.Account`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Account) struct from the [`github.com/ethereum/go-ethereum/accounts`](https://godoc.org/github.com/ethereum/go-ethereum/accounts) package. Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager) called `am` from the previous section, we can easily execute all of the described lifecycle operations with a handful of function calls (error handling omitted).
+An PFC account is implemented by the [`accounts.Account`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Account) struct from the [`github.com/PFC-PeafowlChain/PFCoin/accounts`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts) package. Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager) called `am` from the previous section, we can easily execute all of the described lifecycle operations with a handful of function calls (error handling omitted).
 
 ```go
 // Create a new account with the specified encryption passphrase.
@@ -76,7 +76,7 @@ am.Delete(newAcc, "Update password");
 impAcc, _ := am.Import(jsonAcc, "Export password", "Import password");
 ```
 
-*Although instances of [`accounts.Account`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Account) can be used to access various information about specific PFC accounts, they do not contain any sensitive data (such as passphrases or private keys), rather act solely as identifiers for client code and the keystore.*
+*Although instances of [`accounts.Account`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Account) can be used to access various information about specific PFC accounts, they do not contain any sensitive data (such as passphrases or private keys), rather act solely as identifiers for client code and the keystore.*
 
 ## Signing authorization
 
@@ -91,7 +91,7 @@ There are a few different ways one can authorize the account manager to execute 
 
 ### Signing from Go
 
-Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager) called `am` from the previous sections, we can create a new account to sign transactions with via it's already demonstrated [`NewAccount`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager.NewAccount) method; and to avoid going into transaction creation for now, we can hard-code a random [`common.Hash`](https://godoc.org/github.com/ethereum/go-ethereum/common#Hash) to sign instead.
+Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager) called `am` from the previous sections, we can create a new account to sign transactions with via it's already demonstrated [`NewAccount`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager.NewAccount) method; and to avoid going into transaction creation for now, we can hard-code a random [`common.Hash`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/common#Hash) to sign instead.
 
 ```go
 // Create a new account to sign transactions with
@@ -115,4 +115,4 @@ am.TimedUnlock(signer, "Signer password", time.Second);
 signature, _ = am.Sign(signer.Address, txHash.Bytes());
 ```
 
-You may wonder why [`SignWithPassphrase`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager.SignWithPassphrase) takes an [`accounts.Account`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Account) as the signer, whereas [`Sign`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager.Sign) takes only a [`common.Address`](https://godoc.org/github.com/ethereum/go-ethereum/common#Address). The reason is that an [`accounts.Account`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Account) object may also contain a custom key-path, allowing [`SignWithPassphrase`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager.SignWithPassphrase) to sign using accounts outside of the keystore; however [`Sign`](https://godoc.org/github.com/ethereum/go-ethereum/accounts#Manager.Sign) relies on accounts already unlocked within the keystore, so it cannot specify custom paths.
+You may wonder why [`SignWithPassphrase`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager.SignWithPassphrase) takes an [`accounts.Account`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Account) as the signer, whereas [`Sign`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager.Sign) takes only a [`common.Address`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/common#Address). The reason is that an [`accounts.Account`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Account) object may also contain a custom key-path, allowing [`SignWithPassphrase`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager.SignWithPassphrase) to sign using accounts outside of the keystore; however [`Sign`](https://godoc.org/github.com/PFC-PeafowlChain/PFCoin/accounts#Manager.Sign) relies on accounts already unlocked within the keystore, so it cannot specify custom paths.
