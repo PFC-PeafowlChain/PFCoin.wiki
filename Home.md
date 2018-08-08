@@ -3,6 +3,8 @@
 
 This is the Wiki for the official PFC golang implementation. For generic PFC-related information (whitepaper, yellow paper, protocol and interface specs, APIs, DAPP development guides, etc) see the [Ethereum main wiki](https://github.com/ethereum/wiki/wiki). 
 
+PFC Mainnet Network ID: 18080
+
 Main entry points:
 
 * [Installation Instructions](https://github.com/PFC-PeafowlChain/PFCoin/wiki/Building-PFC)
